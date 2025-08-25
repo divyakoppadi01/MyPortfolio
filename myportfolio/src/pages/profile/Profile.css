@@ -1,0 +1,112 @@
+/* General Styles */
+.certifications {
+    text-align: center;
+    padding: 80px;
+}
+
+.ctitle {
+    font-size: 35px;
+    font-weight: 900;
+    margin: 50px 0; /* Added top and bottom margin */
+}
+
+.highlight-text {
+    color: #2980b9; /* Blue color */
+    font-weight: 900;
+}
+
+
+
+/* Profile Container */
+.profiles-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+    max-width: 700px;
+    margin: 50px auto;
+}
+
+/* Profile Card */
+/* .profile-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 330px;
+    height: 220px;
+    border-radius: 12px;
+    background-color: #3498db;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease-in-out, background-color 0.3s ease;
+    text-decoration: none;
+    color: #fff;
+} */
+ /* Ensure relative positioning for profile-card */
+.profile-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 330px;
+    height: 220px;
+    border-radius: 12px;
+    background-color: #3498db;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease-in-out, background-color 0.3s ease;
+    text-decoration: none;
+    color: #fff;
+}
+
+/* Ensure Tap to See text is always visible */
+.tap-to-see {
+    position: absolute;
+    bottom: 15px;
+    font-size: 14px;
+    color: rgba(44, 42, 42, 0.7); /* Light transparent white */
+    font-weight: bold;
+}
+
+
+/* Hover Effect */
+.profile-card:hover {
+    transform: scale(1.07);
+    background-color: #2980b9;
+}
+
+/* Profile Icons */
+.profile-icon {
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+
+/* Profile Links */
+.profile-link {
+    font-size: 20px;
+    font-weight: bold;
+    color: #fff;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .profiles-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .profile-card {
+        width: 70%; /* Adjusted width for better centering */
+        max-width: 300px; /* Prevents it from being too wide */
+    }
+}
+
+
+
+
+
+  
